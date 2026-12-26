@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<!-- Bilingual support: switch to lang="ar" dir="rtl" for Arabic (RTL) -->
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Browse digital products, templates, plugins, and tools from Codea Company's flagship Codea Suite project."
+        data-i18n-content="store.meta.description">
+    <title data-i18n="store.meta.title">Codea Store</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/store.js" defer></script>
+</head>
+
+<body>
+    <!-- Accessibility skip link for keyboard users -->
+    <a class="skip-link" href="#main-content" data-i18n="common.skipToContent">Skip to main content</a>
+
+    <!-- Shared site header (consistent across all three pages) -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="site-logo" href="index.html" data-i18n-aria-label="brand.homeLink">
+                <span class="logo-text" data-i18n="brand.name">Codea Company</span>
+            </a>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"
+                data-i18n-aria-label="nav.ariaLabel">
+                <ul class="nav-list" id="primary-nav-list">
+                    <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                    <li><a href="index.html#services" data-i18n="nav.services">Services</a></li>
+                    <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+                    <li><a href="store.html" aria-current="page" data-i18n="nav.store">Store</a></li>
+                    <li><a href="legal.html" data-i18n="nav.legal">Legal</a></li>
+                    <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Language switcher placeholder (HTML structure only; logic added in JS phase) -->
+                <div class="language-switcher" role="group" aria-label="Language selection"
+                    data-i18n-aria-label="lang.ariaLabel">
+                    <button type="button" class="lang-btn" data-lang="en" lang="en" dir="ltr"
+                        aria-pressed="true">English</button>
+                    <button type="button" class="lang-btn" data-lang="ar" lang="ar" dir="rtl"
+                        aria-pressed="false">العربية</button>
+                </div>
+
+                <!-- Mobile menu toggle button hook (behavior added in CSS/JS phases) -->
+                <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav-list"
+                    aria-label="Toggle navigation menu" data-i18n-aria-label="nav.toggleMenu">
+                    <span data-i18n="nav.menu">Menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main store page content -->
+    <main id="main-content">
+        <!-- Store hero / introduction connecting the store to the Codea Suite project -->
+        <section id="store-hero" class="store-hero" aria-labelledby="store-heading">
+            <nav class="breadcrumb" aria-label="Breadcrumb" data-i18n-aria-label="common.breadcrumbAriaLabel">
+                <ol>
+                    <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                    <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+                    <li aria-current="page" data-i18n="nav.store">Store</li>
+                </ol>
+            </nav>
+
+            <header class="store-hero-content">
+                <p class="section-eyebrow" data-i18n="store.hero.eyebrow">Codea Suite Project</p>
+                <h1 id="store-heading" data-i18n="store.hero.title">Codea Store</h1>
+                <p data-i18n="store.hero.description">
+                    Discover ready-to-use digital products built by Codea Company under the Codea Suite project —
+                    including UI kits, starter templates, developer plugins, and workflow tools.
+                </p>
+                <a class="cta-secondary" href="index.html#projects" data-i18n="store.hero.backToProjects">About This
+                    Project</a>
+            </header>
+        </section>
+
+        <!-- Store toolbar: search, category filter buttons, sorting, and cart link (HTML hooks for JS phase) -->
+        <section id="store-controls" class="store-controls" aria-label="Search, filter, and sort products"
+            data-i18n-aria-label="store.controls.ariaLabel">
+            <form class="store-search-form" role="search" action="#" method="get">
+                <label for="product-search" data-i18n="store.controls.searchLabel">Search products</label>
+                <input type="search" id="product-search" name="q" placeholder="Search templates, plugins, tools..."
+                    data-i18n-placeholder="store.controls.searchPlaceholder">
+            </form>
+
+            <div class="category-filters" role="group" aria-label="Product categories"
+                data-i18n-aria-label="store.controls.categoriesAriaLabel">
+                <button type="button" class="filter-btn" data-category="all" aria-pressed="true"
+                    data-i18n="store.categories.all">All Products</button>
+                <button type="button" class="filter-btn" data-category="templates" aria-pressed="false"
+                    data-i18n="store.categories.templates">Templates</button>
+                <button type="button" class="filter-btn" data-category="plugins" aria-pressed="false"
+                    data-i18n="store.categories.plugins">Plugins</button>
+                <button type="button" class="filter-btn" data-category="ui-kits" aria-pressed="false"
+                    data-i18n="store.categories.uiKits">UI Kits</button>
+                <button type="button" class="filter-btn" data-category="tools" aria-pressed="false"
+                    data-i18n="store.categories.tools">Tools</button>
+            </div>
+
+            <div class="sort-control">
+                <label for="product-sort" data-i18n="store.controls.sortLabel">Sort by</label>
+                <select id="product-sort" name="sort">
+                    <option value="featured" data-i18n="store.sort.featured">Featured</option>
+                    <option value="price-asc" data-i18n="store.sort.priceAsc">Price: Low to High</option>
+                    <option value="price-desc" data-i18n="store.sort.priceDesc">Price: High to Low</option>
+                    <option value="newest" data-i18n="store.sort.newest">Newest</option>
+                </select>
+            </div>
+
+            <div class="cart-indicator" aria-live="polite">
+                <a href="#cart-summary" data-i18n-aria-label="store.cart.viewCartAriaLabel">
+                    <span data-i18n="store.cart.label">Cart</span>
+                    (<span data-cart-count><bdi dir="ltr">0</bdi></span>)
+                </a>
+            </div>
+        </section>
+
+        <!-- Products catalog grid showcasing items from the Codea Suite project -->
+        <section id="products" class="products-section" aria-labelledby="products-heading">
+            <header class="section-header">
+                <h2 id="products-heading" data-i18n="store.products.title">Available Products</h2>
+                <p data-i18n="store.products.description">
+                    Every product includes documentation, bilingual layout considerations, and regular updates.
+                </p>
+            </header>
+
+            <div class="product-grid" id="product-grid">
+                <article class="product-card" data-product-id="codea-starter-web" data-category="templates">
+                    <figure class="product-media">
+                        <img src="images/product-web-starter.png" alt="Preview of Codea Web Starter Template"
+                            data-i18n-alt="store.products.webStarter.imageAlt">
+                    </figure>
+                    <div class="product-body">
+                        <p class="product-category" data-i18n="store.categories.templates">Templates</p>
+                        <h3 data-i18n="store.products.webStarter.title">Codea Web Starter Template</h3>
+                        <p data-i18n="store.products.webStarter.description">
+                            A semantic, accessible multi-page website starter prepared for English LTR and Arabic RTL
+                            projects.
+                        </p>
+                        <p class="product-meta">
+                            <span data-i18n="store.products.versionLabel">Version:</span>
+                            <bdi dir="ltr">v1.2.0</bdi>
+                        </p>
+                        <p class="product-price" data-price="49">
+                            <bdi dir="ltr">$49.00</bdi>
+                        </p>
+                        <div class="product-actions">
+                            <button type="button" class="add-to-cart-btn" data-product-id="codea-starter-web"
+                                data-i18n="store.products.addToCart">Add to Cart</button>
+                            <a class="product-details-link" href="#store-info"
+                                data-i18n="store.products.licenseInfo">License Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-product-id="codea-rtl-ui-kit" data-category="ui-kits">
+                    <figure class="product-media">
+                        <img src="images/product-ui-kit.png" alt="Preview of Codea Bilingual UI Kit"
+                            data-i18n-alt="store.products.uiKit.imageAlt">
+                    </figure>
+                    <div class="product-body">
+                        <p class="product-category" data-i18n="store.categories.uiKits">UI Kits</p>
+                        <h3 data-i18n="store.products.uiKit.title">Codea Bilingual UI Kit</h3>
+                        <p data-i18n="store.products.uiKit.description">
+                            A collection of reusable interface components crafted to adapt seamlessly between Arabic and
+                            English layouts.
+                        </p>
+                        <p class="product-meta">
+                            <span data-i18n="store.products.versionLabel">Version:</span>
+                            <bdi dir="ltr">v2.0.1</bdi>
+                        </p>
+                        <p class="product-price" data-price="69">
+                            <bdi dir="ltr">$69.00</bdi>
+                        </p>
+                        <div class="product-actions">
+                            <button type="button" class="add-to-cart-btn" data-product-id="codea-rtl-ui-kit"
+                                data-i18n="store.products.addToCart">Add to Cart</button>
+                            <a class="product-details-link" href="#store-info"
+                                data-i18n="store.products.licenseInfo">License Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-product-id="codea-i18n-plugin" data-category="plugins">
+                    <figure class="product-media">
+                        <img src="images/product-i18n-plugin.png" alt="Preview of Codea Translation Helper Plugin"
+                            data-i18n-alt="store.products.i18nPlugin.imageAlt">
+                    </figure>
+                    <div class="product-body">
+                        <p class="product-category" data-i18n="store.categories.plugins">Plugins</p>
+                        <h3 data-i18n="store.products.i18nPlugin.title">Translation Helper Plugin</h3>
+                        <p data-i18n="store.products.i18nPlugin.description">
+                            A lightweight plugin to manage translation keys, directional switching, and localized page
+                            metadata.
+                        </p>
+                        <p class="product-meta">
+                            <span data-i18n="store.products.versionLabel">Version:</span>
+                            <bdi dir="ltr">v1.0.4</bdi>
+                        </p>
+                        <p class="product-price" data-price="35">
+                            <bdi dir="ltr">$35.00</bdi>
+                        </p>
+                        <div class="product-actions">
+                            <button type="button" class="add-to-cart-btn" data-product-id="codea-i18n-plugin"
+                                data-i18n="store.products.addToCart">Add to Cart</button>
+                            <a class="product-details-link" href="#store-info"
+                                data-i18n="store.products.licenseInfo">License Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-product-id="codea-audit-cli" data-category="tools">
+                    <figure class="product-media">
+                        <img src="images/product-audit-tool.png" alt="Preview of Codea QA Checklist Tool"
+                            data-i18n-alt="store.products.auditTool.imageAlt">
+                    </figure>
+                    <div class="product-body">
+                        <p class="product-category" data-i18n="store.categories.tools">Tools</p>
+                        <h3 data-i18n="store.products.auditTool.title">Pre-Launch QA Toolkit</h3>
+                        <p data-i18n="store.products.auditTool.description">
+                            Structured testing checklists and release scripts for auditing accessibility, performance,
+                            and browser compatibility.
+                        </p>
+                        <p class="product-meta">
+                            <span data-i18n="store.products.versionLabel">Version:</span>
+                            <bdi dir="ltr">v1.5.0</bdi>
+                        </p>
+                        <p class="product-price" data-price="29">
+                            <bdi dir="ltr">$29.00</bdi>
+                        </p>
+                        <div class="product-actions">
+                            <button type="button" class="add-to-cart-btn" data-product-id="codea-audit-cli"
+                                data-i18n="store.products.addToCart">Add to Cart</button>
+                            <a class="product-details-link" href="#store-info"
+                                data-i18n="store.products.licenseInfo">License Details</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Cart summary placeholder (dynamic items and totals will be wired in JS phase) -->
+        <section id="cart-summary" class="cart-section" aria-labelledby="cart-heading">
+            <header class="section-header">
+                <h2 id="cart-heading" data-i18n="store.cart.title">Your Cart</h2>
+            </header>
+
+            <div class="cart-items" id="cart-items" aria-live="polite">
+                <p class="cart-empty-message" data-i18n="store.cart.empty">Your cart is currently empty.</p>
+            </div>
+
+            <div class="cart-totals">
+                <p>
+                    <span data-i18n="store.cart.subtotalLabel">Subtotal:</span>
+                    <strong id="cart-subtotal"><bdi dir="ltr">$0.00</bdi></strong>
+                </p>
+                <button type="button" class="checkout-btn" disabled data-i18n="store.cart.checkout">Proceed to
+                    Checkout</button>
+            </div>
+        </section>
+
+        <!-- Store licensing, delivery, and policy references -->
+        <section id="store-info" class="store-info-section" aria-labelledby="store-info-heading">
+            <header class="section-header">
+                <h2 id="store-info-heading" data-i18n="store.info.title">Licensing &amp; Support</h2>
+            </header>
+
+            <div class="store-info-grid">
+                <article class="info-card">
+                    <h3 data-i18n="store.info.delivery.title">Instant Digital Delivery</h3>
+                    <p data-i18n="store.info.delivery.description">
+                        All Codea Suite downloads and documentation are provided digitally immediately after order
+                        confirmation.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <h3 data-i18n="store.info.licensing.title">Clear Licensing</h3>
+                    <p>
+                        <span data-i18n="store.info.licensing.beforeLink">Each product includes a standard commercial
+                            license for client or internal projects. Review our</span>
+                        <a href="legal.html#terms-conditions" data-i18n="footer.termsConditions">Terms &amp;
+                            Conditions</a>
+                        <span data-i18n="store.info.licensing.afterLink">for full usage rules.</span>
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <h3 data-i18n="store.info.privacy.title">Data Protection</h3>
+                    <p>
+                        <span data-i18n="store.info.privacy.beforeLink">We handle customer information responsibly. Read
+                            our</span>
+                        <a href="legal.html#privacy-policy" data-i18n="footer.privacyPolicy">Privacy Policy</a>
+                        <span data-i18n="store.info.privacy.afterLink">to learn how your data is protected.</span>
+                    </p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shared site footer (consistent across all three pages) -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a class="site-logo" href="index.html">
+                    <span class="logo-text" data-i18n="brand.name">Codea Company</span>
+                </a>
+                <p data-i18n="footer.summary">
+                    Software development services and digital products engineered for reliability, clarity, and growth.
+                </p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Footer navigation" data-i18n-aria-label="footer.navAriaLabel">
+                <h2 data-i18n="footer.companyHeading">Company</h2>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                    <li><a href="index.html#services" data-i18n="nav.services">Services</a></li>
+                    <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+                    <li><a href="store.html" aria-current="page" data-i18n="nav.store">Store</a></li>
+                    <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <nav class="footer-legal-nav" aria-label="Legal navigation" data-i18n-aria-label="footer.legalAriaLabel">
+                <h2 data-i18n="footer.legalHeading">Legal</h2>
+                <ul>
+                    <li><a href="legal.html" data-i18n="footer.legalOverview">Legal Overview</a></li>
+                    <li><a href="legal.html#privacy-policy" data-i18n="footer.privacyPolicy">Privacy Policy</a></li>
+                    <li><a href="legal.html#terms-conditions" data-i18n="footer.termsConditions">Terms &amp;
+                            Conditions</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-contact">
+                <h2 data-i18n="footer.contactHeading">Contact</h2>
+                <address>
+                    <p>
+                        <a href="mailto:hello@codeacompany.com"><bdi dir="ltr">hello@codeacompany.com</bdi></a>
+                    </p>
+                    <p>
+                        <a href="tel:+15550102026"><bdi dir="ltr">+1 (555) 010-2026</bdi></a>
+                    </p>
+                </address>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <small>&copy; <bdi dir="ltr">2026</bdi> <span data-i18n="brand.name">Codea Company</span>. <span
+                    data-i18n="footer.rights">All rights reserved.</span></small>
+        </div>
+    </footer>
+</body>
+
+</html>

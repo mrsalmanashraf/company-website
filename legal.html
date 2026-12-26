@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<!-- Bilingual support: switch to lang="ar" dir="rtl" for Arabic (RTL) -->
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Read Codea Company's Privacy Policy and Terms and Conditions governing our website, services, and store products."
+        data-i18n-content="legal.meta.description">
+    <title data-i18n="legal.meta.title">Codea Company | Legal</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/legal.js" defer></script>
+</head>
+
+<body>
+    <!-- Accessibility skip link for keyboard users -->
+    <a class="skip-link" href="#main-content" data-i18n="common.skipToContent">Skip to main content</a>
+
+    <!-- Shared site header (consistent across all three pages) -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="site-logo" href="index.html" data-i18n-aria-label="brand.homeLink">
+                <span class="logo-text" data-i18n="brand.name">Codea Company</span>
+            </a>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"
+                data-i18n-aria-label="nav.ariaLabel">
+                <ul class="nav-list" id="primary-nav-list">
+                    <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                    <li><a href="index.html#services" data-i18n="nav.services">Services</a></li>
+                    <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+                    <li><a href="store.html" data-i18n="nav.store">Store</a></li>
+                    <li><a href="legal.html" aria-current="page" data-i18n="nav.legal">Legal</a></li>
+                    <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Language switcher placeholder (HTML structure only; logic added in JS phase) -->
+                <div class="language-switcher" role="group" aria-label="Language selection"
+                    data-i18n-aria-label="lang.ariaLabel">
+                    <button type="button" class="lang-btn" data-lang="en" lang="en" dir="ltr"
+                        aria-pressed="true">English</button>
+                    <button type="button" class="lang-btn" data-lang="ar" lang="ar" dir="rtl"
+                        aria-pressed="false">العربية</button>
+                </div>
+
+                <!-- Mobile menu toggle button hook (behavior added in CSS/JS phases) -->
+                <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav-list"
+                    aria-label="Toggle navigation menu" data-i18n-aria-label="nav.toggleMenu">
+                    <span data-i18n="nav.menu">Menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main legal page content -->
+    <main id="main-content">
+        <!-- Legal page header with breadcrumb and last-updated date -->
+        <section id="legal-hero" class="legal-hero" aria-labelledby="legal-heading">
+            <nav class="breadcrumb" aria-label="Breadcrumb" data-i18n-aria-label="common.breadcrumbAriaLabel">
+                <ol>
+                    <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                    <li aria-current="page" data-i18n="nav.legal">Legal</li>
+                </ol>
+            </nav>
+
+            <header class="legal-hero-content">
+                <p class="section-eyebrow" data-i18n="legal.hero.eyebrow">Policies &amp; Agreements</p>
+                <h1 id="legal-heading" data-i18n="legal.hero.title">Legal Information</h1>
+                <p data-i18n="legal.hero.description">
+                    This page outlines how Codea Company handles your personal data and the terms governing the use of
+                    our website, software development services, and store products.
+                </p>
+                <p class="legal-updated">
+                    <span data-i18n="legal.hero.lastUpdatedLabel">Last updated:</span>
+                    <time datetime="2026-12-26" data-i18n="legal.hero.lastUpdatedDate">December 26, 2026</time>
+                </p>
+            </header>
+        </section>
+
+        <div class="legal-layout">
+            <!-- Table of contents for jumping directly to either policy or its subsections -->
+            <aside class="legal-toc" aria-label="On this page" data-i18n-aria-label="legal.toc.ariaLabel">
+                <h2 data-i18n="legal.toc.title">Contents</h2>
+                <nav aria-label="Legal sections" data-i18n-aria-label="legal.toc.navAriaLabel">
+                    <ul>
+                        <li>
+                            <a href="#privacy-policy" data-i18n="legal.privacy.title">Privacy Policy</a>
+                            <ul>
+                                <li><a href="#privacy-collect" data-i18n="legal.privacy.collect.title">Information We
+                                        Collect</a></li>
+                                <li><a href="#privacy-use" data-i18n="legal.privacy.use.title">How We Use
+                                        Information</a></li>
+                                <li><a href="#privacy-security" data-i18n="legal.privacy.security.title">Data Storage
+                                        &amp; Security</a></li>
+                                <li><a href="#privacy-cookies" data-i18n="legal.privacy.cookies.title">Cookies &amp;
+                                        Preferences</a></li>
+                                <li><a href="#privacy-rights" data-i18n="legal.privacy.rights.title">Your Rights</a>
+                                </li>
+                                <li><a href="#privacy-contact" data-i18n="legal.privacy.contact.title">Privacy
+                                        Inquiries</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#terms-conditions" data-i18n="legal.terms.title">Terms and Conditions</a>
+                            <ul>
+                                <li><a href="#terms-acceptance" data-i18n="legal.terms.acceptance.title">Acceptance of
+                                        Terms</a></li>
+                                <li><a href="#terms-services" data-i18n="legal.terms.services.title">Software
+                                        Development Services</a></li>
+                                <li><a href="#terms-store" data-i18n="legal.terms.store.title">Store Products &amp;
+                                        Licensing</a></li>
+                                <li><a href="#terms-ip" data-i18n="legal.terms.ip.title">Intellectual Property</a></li>
+                                <li><a href="#terms-liability" data-i18n="legal.terms.liability.title">Limitation of
+                                        Liability</a></li>
+                                <li><a href="#terms-changes" data-i18n="legal.terms.changes.title">Changes to These
+                                        Terms</a></li>
+                                <li><a href="#terms-contact" data-i18n="legal.terms.contact.title">Contact
+                                        Information</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- Legal documents container -->
+            <div class="legal-documents">
+                <!-- Privacy Policy document -->
+                <article id="privacy-policy" class="legal-document" aria-labelledby="privacy-heading">
+                    <header class="document-header">
+                        <h2 id="privacy-heading" data-i18n="legal.privacy.title">Privacy Policy</h2>
+                        <p class="document-meta">
+                            <span data-i18n="legal.effectiveDateLabel">Effective date:</span>
+                            <time datetime="2026-12-26" data-i18n="legal.hero.lastUpdatedDate">December 26, 2026</time>
+                        </p>
+                    </header>
+
+                    <section id="privacy-collect" aria-labelledby="privacy-collect-heading">
+                        <h3 id="privacy-collect-heading" data-i18n="legal.privacy.collect.title">Information We Collect
+                        </h3>
+                        <p data-i18n="legal.privacy.collect.body">
+                            We may collect information you voluntarily provide through our contact form, project
+                            inquiries, or store orders, including your name, email address, selected service, and
+                            message details.
+                        </p>
+                    </section>
+
+                    <section id="privacy-use" aria-labelledby="privacy-use-heading">
+                        <h3 id="privacy-use-heading" data-i18n="legal.privacy.use.title">How We Use Information</h3>
+                        <p data-i18n="legal.privacy.use.body">
+                            Information collected is used to respond to your inquiries, deliver software development
+                            services, fulfill Codea Store product requests, improve website reliability, and maintain
+                            communication regarding your projects.
+                        </p>
+                    </section>
+
+                    <section id="privacy-security" aria-labelledby="privacy-security-heading">
+                        <h3 id="privacy-security-heading" data-i18n="legal.privacy.security.title">Data Storage &amp;
+                            Security</h3>
+                        <p data-i18n="legal.privacy.security.body">
+                            We apply reasonable technical and organizational measures to protect personal information
+                            against unauthorized access, alteration, or disclosure.
+                        </p>
+                    </section>
+
+                    <section id="privacy-cookies" aria-labelledby="privacy-cookies-heading">
+                        <h3 id="privacy-cookies-heading" data-i18n="legal.privacy.cookies.title">Cookies &amp;
+                            Preferences</h3>
+                        <p data-i18n="legal.privacy.cookies.body">
+                            Our website may use essential storage mechanisms to remember user preferences such as your
+                            selected display language (English or Arabic) and store cart state.
+                        </p>
+                    </section>
+
+                    <section id="privacy-rights" aria-labelledby="privacy-rights-heading">
+                        <h3 id="privacy-rights-heading" data-i18n="legal.privacy.rights.title">Your Rights</h3>
+                        <p data-i18n="legal.privacy.rights.body">
+                            You may request access to, correction of, or deletion of your personal information held by
+                            Codea Company by contacting us through the details listed below.
+                        </p>
+                    </section>
+
+                    <section id="privacy-contact" aria-labelledby="privacy-contact-heading">
+                        <h3 id="privacy-contact-heading" data-i18n="legal.privacy.contact.title">Privacy Inquiries</h3>
+                        <p>
+                            <span data-i18n="legal.privacy.contact.body">If you have questions regarding this Privacy
+                                Policy, email us at</span>
+                            <a href="mailto:privacy@codeacompany.com"><bdi dir="ltr">privacy@codeacompany.com</bdi></a>
+                            <span data-i18n="legal.privacy.contact.orVisit">or visit our</span>
+                            <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+                            <span data-i18n="legal.privacy.contact.section">section.</span>
+                        </p>
+                    </section>
+                </article>
+
+                <!-- Terms and Conditions document -->
+                <article id="terms-conditions" class="legal-document" aria-labelledby="terms-heading">
+                    <header class="document-header">
+                        <h2 id="terms-heading" data-i18n="legal.terms.title">Terms and Conditions</h2>
+                        <p class="document-meta">
+                            <span data-i18n="legal.effectiveDateLabel">Effective date:</span>
+                            <time datetime="2026-12-26" data-i18n="legal.hero.lastUpdatedDate">December 26, 2026</time>
+                        </p>
+                    </header>
+
+                    <section id="terms-acceptance" aria-labelledby="terms-acceptance-heading">
+                        <h3 id="terms-acceptance-heading" data-i18n="legal.terms.acceptance.title">Acceptance of Terms
+                        </h3>
+                        <p data-i18n="legal.terms.acceptance.body">
+                            By accessing or using the Codea Company website, services, or Codea Store, you agree to be
+                            bound by these Terms and Conditions and any applicable laws and regulations.
+                        </p>
+                    </section>
+
+                    <section id="terms-services" aria-labelledby="terms-services-heading">
+                        <h3 id="terms-services-heading" data-i18n="legal.terms.services.title">Software Development
+                            Services</h3>
+                        <p data-i18n="legal.terms.services.body">
+                            Project scope, timelines, deliverables, payment schedules, and support terms for custom
+                            software development engagements are defined in a separate written agreement between Codea
+                            Company and the client.
+                        </p>
+                    </section>
+
+                    <section id="terms-store" aria-labelledby="terms-store-heading">
+                        <h3 id="terms-store-heading" data-i18n="legal.terms.store.title">Store Products &amp; Licensing
+                        </h3>
+                        <p>
+                            <span data-i18n="legal.terms.store.body">Digital products available on the</span>
+                            <a href="store.html" data-i18n="store.meta.title">Codea Store</a>
+                            <span data-i18n="legal.terms.store.bodyEnd">are licensed for use in accordance with the
+                                license type selected at purchase. Unauthorized redistribution, resale, or claiming
+                                authorship is prohibited.</span>
+                        </p>
+                    </section>
+
+                    <section id="terms-ip" aria-labelledby="terms-ip-heading">
+                        <h3 id="terms-ip-heading" data-i18n="legal.terms.ip.title">Intellectual Property</h3>
+                        <p data-i18n="legal.terms.ip.body">
+                            Unless otherwise agreed in writing, all website content, branding, designs, and Codea Suite
+                            products remain the intellectual property of Codea Company.
+                        </p>
+                    </section>
+
+                    <section id="terms-liability" aria-labelledby="terms-liability-heading">
+                        <h3 id="terms-liability-heading" data-i18n="legal.terms.liability.title">Limitation of Liability
+                        </h3>
+                        <p data-i18n="legal.terms.liability.body">
+                            To the fullest extent permitted by law, Codea Company shall not be liable for any indirect,
+                            incidental, or consequential damages arising from the use of this website or its digital
+                            products.
+                        </p>
+                    </section>
+
+                    <section id="terms-changes" aria-labelledby="terms-changes-heading">
+                        <h3 id="terms-changes-heading" data-i18n="legal.terms.changes.title">Changes to These Terms</h3>
+                        <p data-i18n="legal.terms.changes.body">
+                            We may update these Terms and Conditions periodically. Continued use of the website after
+                            updates are published constitutes acceptance of the revised terms.
+                        </p>
+                    </section>
+
+                    <section id="terms-contact" aria-labelledby="terms-contact-heading">
+                        <h3 id="terms-contact-heading" data-i18n="legal.terms.contact.title">Contact Information</h3>
+                        <p>
+                            <span data-i18n="legal.terms.contact.body">For questions regarding these Terms and
+                                Conditions, please contact</span>
+                            <a href="mailto:legal@codeacompany.com"><bdi dir="ltr">legal@codeacompany.com</bdi></a>.
+                        </p>
+                    </section>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <!-- Shared site footer (consistent across all three pages) -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a class="site-logo" href="index.html">
+                    <span class="logo-text" data-i18n="brand.name">Codea Company</span>
+                </a>
+                <p data-i18n="footer.summary">
+                    Software development services and digital products engineered for reliability, clarity, and growth.
+                </p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Footer navigation" data-i18n-aria-label="footer.navAriaLabel">
+                <h2 data-i18n="footer.companyHeading">Company</h2>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                    <li><a href="index.html#services" data-i18n="nav.services">Services</a></li>
+                    <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+                    <li><a href="store.html" data-i18n="nav.store">Store</a></li>
+                    <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <nav class="footer-legal-nav" aria-label="Legal navigation" data-i18n-aria-label="footer.legalAriaLabel">
+                <h2 data-i18n="footer.legalHeading">Legal</h2>
+                <ul>
+                    <li><a href="legal.html" aria-current="page" data-i18n="footer.legalOverview">Legal Overview</a>
+                    </li>
+                    <li><a href="legal.html#privacy-policy" data-i18n="footer.privacyPolicy">Privacy Policy</a></li>
+                    <li><a href="legal.html#terms-conditions" data-i18n="footer.termsConditions">Terms &amp;
+                            Conditions</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-contact">
+                <h2 data-i18n="footer.contactHeading">Contact</h2>
+                <address>
+                    <p>
+                        <a href="mailto:hello@codeacompany.com"><bdi dir="ltr">hello@codeacompany.com</bdi></a>
+                    </p>
+                    <p>
+                        <a href="tel:+15550102026"><bdi dir="ltr">+1 (555) 010-2026</bdi></a>
+                    </p>
+                </address>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <small>&copy; <bdi dir="ltr">2026</bdi> <span data-i18n="brand.name">Codea Company</span>. <span
+                    data-i18n="footer.rights">All rights reserved.</span></small>
+        </div>
+    </footer>
+</body>
+
+</html>

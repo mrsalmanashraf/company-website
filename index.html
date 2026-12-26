@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<!-- Bilingual support: switch to lang="ar" dir="rtl" for Arabic (RTL) -->
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Codea Company builds custom software, web, and mobile solutions and showcases flagship project products."
+        data-i18n-content="landing.meta.description">
+    <title data-i18n="landing.meta.title">Codea Company | Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/landing.js" defer></script>
+</head>
+
+<body>
+    <!-- Accessibility skip link for keyboard users -->
+    <a class="skip-link" href="#main-content" data-i18n="common.skipToContent">Skip to main content</a>
+
+    <!-- Shared site header (consistent across all three pages) -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="site-logo" href="index.html" aria-current="page" data-i18n-aria-label="brand.homeLink">
+                <span class="logo-text" data-i18n="brand.name">Codea Company</span>
+            </a>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"
+                data-i18n-aria-label="nav.ariaLabel">
+                <ul class="nav-list" id="primary-nav-list">
+                    <li><a href="index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
+                    <li><a href="index.html#services" data-i18n="nav.services">Services</a></li>
+                    <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+                    <li><a href="store.html" data-i18n="nav.store">Store</a></li>
+                    <li><a href="legal.html" data-i18n="nav.legal">Legal</a></li>
+                    <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Language switcher placeholder (HTML structure only; logic added in JS phase) -->
+                <div class="language-switcher" role="group" aria-label="Language selection"
+                    data-i18n-aria-label="lang.ariaLabel">
+                    <button type="button" class="lang-btn" data-lang="en" lang="en" dir="ltr"
+                        aria-pressed="true">English</button>
+                    <button type="button" class="lang-btn" data-lang="ar" lang="ar" dir="rtl"
+                        aria-pressed="false">العربية</button>
+                </div>
+
+                <!-- Mobile menu toggle button hook (behavior added in CSS/JS phases) -->
+                <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav-list"
+                    aria-label="Toggle navigation menu" data-i18n-aria-label="nav.toggleMenu">
+                    <span data-i18n="nav.menu">Menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main landing page content -->
+    <main id="main-content">
+        <!-- Hero section: main headline, value proposition, and primary calls to action -->
+        <section id="hero" class="hero-section" aria-labelledby="hero-heading">
+            <div class="hero-content">
+                <p class="section-eyebrow" data-i18n="landing.hero.eyebrow">Software Engineering &amp; Digital Products
+                </p>
+                <h1 id="hero-heading" data-i18n="landing.hero.title">Building Reliable Software That Moves Your Business
+                    Forward</h1>
+                <p class="hero-description" data-i18n="landing.hero.description">
+                    Codea Company partners with startups and enterprises to design, develop, and scale custom web
+                    applications, mobile apps, and cloud platforms.
+                </p>
+                <div class="hero-actions">
+                    <a class="cta-primary" href="#projects" data-i18n="landing.hero.primaryCta">Explore Our Projects</a>
+                    <a class="cta-secondary" href="store.html" data-i18n="landing.hero.secondaryCta">Visit Project
+                        Store</a>
+                </div>
+            </div>
+
+            <figure class="hero-media">
+                <!-- Placeholder image path inside existing images/ directory -->
+                <img src="images/hero-showcase.png" alt="Overview of Codea Company software dashboards and applications"
+                    data-i18n-alt="landing.hero.imageAlt">
+                <figcaption data-i18n="landing.hero.imageCaption">Custom-built platforms crafted by Codea Company.
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- About section: brief company background and key figures -->
+        <section id="about" class="about-section" aria-labelledby="about-heading">
+            <header class="section-header">
+                <h2 id="about-heading" data-i18n="landing.about.title">About Codea Company</h2>
+                <p data-i18n="landing.about.description">
+                    We combine clean engineering, thoughtful user experience, and transparent collaboration to turn
+                    complex ideas into dependable digital products.
+                </p>
+            </header>
+
+            <dl class="company-stats">
+                <div class="stat-item">
+                    <dt data-i18n="landing.about.statProjectsLabel">Projects Delivered</dt>
+                    <dd><bdi dir="ltr">45+</bdi></dd>
+                </div>
+                <div class="stat-item">
+                    <dt data-i18n="landing.about.statClientsLabel">Global Clients</dt>
+                    <dd><bdi dir="ltr">30+</bdi></dd>
+                </div>
+                <div class="stat-item">
+                    <dt data-i18n="landing.about.statExperienceLabel">Years of Experience</dt>
+                    <dd><bdi dir="ltr">6+</bdi></dd>
+                </div>
+            </dl>
+        </section>
+
+        <!-- Services section: core software development services offered -->
+        <section id="services" class="services-section" aria-labelledby="services-heading">
+            <header class="section-header">
+                <p class="section-eyebrow" data-i18n="landing.services.eyebrow">What We Do</p>
+                <h2 id="services-heading" data-i18n="landing.services.title">Our Services</h2>
+                <p data-i18n="landing.services.description">
+                    End-to-end software development services tailored to your goals, timeline, and technical needs.
+                </p>
+            </header>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <h3 data-i18n="landing.services.web.title">Web Application Development</h3>
+                    <p data-i18n="landing.services.web.description">
+                        Responsive, accessible, and scalable web platforms built with modern architectures for desktop
+                        and mobile users.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3 data-i18n="landing.services.mobile.title">Mobile App Development</h3>
+                    <p data-i18n="landing.services.mobile.description">
+                        Native and cross-platform mobile applications designed for smooth performance and intuitive
+                        everyday use.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3 data-i18n="landing.services.custom.title">Custom Software Solutions</h3>
+                    <p data-i18n="landing.services.custom.description">
+                        Bespoke internal tools, automation pipelines, and system integrations that streamline your
+                        business operations.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3 data-i18n="landing.services.cloud.title">Cloud &amp; DevOps</h3>
+                    <p data-i18n="landing.services.cloud.description">
+                        Secure cloud deployment, continuous integration, monitoring, and infrastructure optimization for
+                        dependable uptime.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3 data-i18n="landing.services.uiux.title">UI/UX Design</h3>
+                    <p data-i18n="landing.services.uiux.description">
+                        User-centered interfaces with multilingual and right-to-left readiness for regional and global
+                        audiences.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3 data-i18n="landing.services.support.title">Maintenance &amp; Support</h3>
+                    <p data-i18n="landing.services.support.description">
+                        Ongoing updates, security patches, performance audits, and technical support after launch.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects section: portfolio showcase linking the flagship project to store.html -->
+        <section id="projects" class="projects-section" aria-labelledby="projects-heading">
+            <header class="section-header">
+                <p class="section-eyebrow" data-i18n="landing.projects.eyebrow">Selected Work</p>
+                <h2 id="projects-heading" data-i18n="landing.projects.title">Our Projects</h2>
+                <p data-i18n="landing.projects.description">
+                    Explore a selection of platforms and products designed and engineered by our team.
+                </p>
+            </header>
+
+            <div class="projects-grid">
+                <article class="project-card project-card-featured">
+                    <figure class="project-media">
+                        <img src="images/project-codea-suite.png" alt="Preview of the Codea Suite product platform"
+                            data-i18n-alt="landing.projects.suite.imageAlt">
+                    </figure>
+                    <div class="project-body">
+                        <p class="project-category" data-i18n="landing.projects.suite.category">Flagship Product
+                            Ecosystem</p>
+                        <h3 data-i18n="landing.projects.suite.title">Codea Suite</h3>
+                        <p data-i18n="landing.projects.suite.description">
+                            A modular collection of developer kits, templates, and plugins built to accelerate modern
+                            software teams. Available directly through our online store.
+                        </p>
+                        <ul class="project-tags">
+                            <li data-i18n="landing.projects.suite.tag1">Templates</li>
+                            <li data-i18n="landing.projects.suite.tag2">Plugins</li>
+                            <li data-i18n="landing.projects.suite.tag3">Bilingual Ready</li>
+                        </ul>
+                        <a class="project-link" href="store.html" data-i18n="landing.projects.suite.cta">Browse Codea
+                            Suite Store</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <figure class="project-media">
+                        <img src="images/project-client-portal.png"
+                            alt="Preview of the enterprise client operations portal"
+                            data-i18n-alt="landing.projects.portal.imageAlt">
+                    </figure>
+                    <div class="project-body">
+                        <p class="project-category" data-i18n="landing.projects.portal.category">Web Platform</p>
+                        <h3 data-i18n="landing.projects.portal.title">Enterprise Operations Portal</h3>
+                        <p data-i18n="landing.projects.portal.description">
+                            A centralized dashboard enabling teams to manage service requests, track delivery
+                            milestones, and generate real-time operational reports.
+                        </p>
+                        <ul class="project-tags">
+                            <li data-i18n="landing.projects.portal.tag1">Web App</li>
+                            <li data-i18n="landing.projects.portal.tag2">Analytics</li>
+                            <li data-i18n="landing.projects.portal.tag3">Cloud</li>
+                        </ul>
+                        <a class="project-link" href="#contact" data-i18n="landing.projects.portal.cta">Request Similar
+                            Solution</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <figure class="project-media">
+                        <img src="images/project-mobile-booking.png"
+                            alt="Preview of the mobile service booking application"
+                            data-i18n-alt="landing.projects.mobile.imageAlt">
+                    </figure>
+                    <div class="project-body">
+                        <p class="project-category" data-i18n="landing.projects.mobile.category">Mobile Application</p>
+                        <h3 data-i18n="landing.projects.mobile.title">Service Booking Mobile App</h3>
+                        <p data-i18n="landing.projects.mobile.description">
+                            A bilingual customer booking application with scheduling, instant status notifications, and
+                            integrated customer support.
+                        </p>
+                        <ul class="project-tags">
+                            <li data-i18n="landing.projects.mobile.tag1">iOS &amp; Android</li>
+                            <li data-i18n="landing.projects.mobile.tag2">Scheduling</li>
+                            <li data-i18n="landing.projects.mobile.tag3">EN / AR</li>
+                        </ul>
+                        <a class="project-link" href="#contact" data-i18n="landing.projects.mobile.cta">Request Similar
+                            Solution</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Process section: overview of how Codea Company executes client projects -->
+        <section id="process" class="process-section" aria-labelledby="process-heading">
+            <header class="section-header">
+                <h2 id="process-heading" data-i18n="landing.process.title">How We Work</h2>
+                <p data-i18n="landing.process.description">
+                    A structured delivery workflow designed to keep your project transparent from idea to launch.
+                </p>
+            </header>
+
+            <ol class="process-steps">
+                <li class="process-step">
+                    <h3 data-i18n="landing.process.step1.title">Discovery &amp; Planning</h3>
+                    <p data-i18n="landing.process.step1.description">We align on business goals, target users, scope,
+                        and technical requirements.</p>
+                </li>
+                <li class="process-step">
+                    <h3 data-i18n="landing.process.step2.title">Design &amp; Prototyping</h3>
+                    <p data-i18n="landing.process.step2.description">We map user flows and interface layouts tailored
+                        for both LTR and RTL experiences.</p>
+                </li>
+                <li class="process-step">
+                    <h3 data-i18n="landing.process.step3.title">Engineering &amp; Testing</h3>
+                    <p data-i18n="landing.process.step3.description">We develop modular, maintainable code backed by
+                        thorough quality assurance.</p>
+                </li>
+                <li class="process-step">
+                    <h3 data-i18n="landing.process.step4.title">Launch &amp; Support</h3>
+                    <p data-i18n="landing.process.step4.description">We deploy smoothly, monitor performance, and
+                        continue supporting your product.</p>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Contact section: inquiry form and direct contact details -->
+        <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+            <header class="section-header">
+                <h2 id="contact-heading" data-i18n="landing.contact.title">Start a Project With Us</h2>
+                <p data-i18n="landing.contact.description">
+                    Tell us about your software idea or project requirements, and our team will get back to you.
+                </p>
+            </header>
+
+            <div class="contact-layout">
+                <form class="contact-form" action="#" method="post" aria-label="Contact form"
+                    data-i18n-aria-label="landing.contact.form.ariaLabel">
+                    <div class="form-field">
+                        <label for="contact-name" data-i18n="landing.contact.form.nameLabel">Full Name</label>
+                        <input type="text" id="contact-name" name="name" required placeholder="Enter your full name"
+                            data-i18n-placeholder="landing.contact.form.namePlaceholder">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="contact-email" data-i18n="landing.contact.form.emailLabel">Email Address</label>
+                        <input type="email" id="contact-email" name="email" dir="ltr" required
+                            placeholder="name@example.com"
+                            data-i18n-placeholder="landing.contact.form.emailPlaceholder">
+                    </div>
+
+                    <div class="form-field">
+                        <label for="contact-service" data-i18n="landing.contact.form.serviceLabel">Service
+                            Needed</label>
+                        <select id="contact-service" name="service">
+                            <option value="web" data-i18n="landing.services.web.title">Web Application Development
+                            </option>
+                            <option value="mobile" data-i18n="landing.services.mobile.title">Mobile App Development
+                            </option>
+                            <option value="custom" data-i18n="landing.services.custom.title">Custom Software Solutions
+                            </option>
+                            <option value="cloud" data-i18n="landing.services.cloud.title">Cloud &amp; DevOps</option>
+                            <option value="uiux" data-i18n="landing.services.uiux.title">UI/UX Design</option>
+                            <option value="support" data-i18n="landing.services.support.title">Maintenance &amp; Support
+                            </option>
+                        </select>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="contact-message" data-i18n="landing.contact.form.messageLabel">Project
+                            Details</label>
+                        <textarea id="contact-message" name="message" rows="5" required
+                            placeholder="Briefly describe your project goals and timeline"
+                            data-i18n-placeholder="landing.contact.form.messagePlaceholder"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn" data-i18n="landing.contact.form.submit">Send
+                        Inquiry</button>
+                </form>
+
+                <aside class="contact-details" aria-labelledby="contact-details-heading">
+                    <h3 id="contact-details-heading" data-i18n="landing.contact.info.title">Direct Contact</h3>
+                    <address>
+                        <p>
+                            <span data-i18n="common.emailLabel">Email:</span>
+                            <a href="mailto:hello@codeacompany.com"><bdi dir="ltr">hello@codeacompany.com</bdi></a>
+                        </p>
+                        <p>
+                            <span data-i18n="common.phoneLabel">Phone:</span>
+                            <a href="tel:+15550102026"><bdi dir="ltr">+1 (555) 010-2026</bdi></a>
+                        </p>
+                        <p data-i18n="landing.contact.info.hours">Working Hours: Sun – Thu, 9:00 AM – 6:00 PM</p>
+                    </address>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shared site footer (consistent across all three pages) -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a class="site-logo" href="index.html">
+                    <span class="logo-text" data-i18n="brand.name">Codea Company</span>
+                </a>
+                <p data-i18n="footer.summary">
+                    Software development services and digital products engineered for reliability, clarity, and growth.
+                </p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Footer navigation" data-i18n-aria-label="footer.navAriaLabel">
+                <h2 data-i18n="footer.companyHeading">Company</h2>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                    <li><a href="index.html#services" data-i18n="nav.services">Services</a></li>
+                    <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
+                    <li><a href="store.html" data-i18n="nav.store">Store</a></li>
+                    <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <nav class="footer-legal-nav" aria-label="Legal navigation" data-i18n-aria-label="footer.legalAriaLabel">
+                <h2 data-i18n="footer.legalHeading">Legal</h2>
+                <ul>
+                    <li><a href="legal.html" data-i18n="footer.legalOverview">Legal Overview</a></li>
+                    <li><a href="legal.html#privacy-policy" data-i18n="footer.privacyPolicy">Privacy Policy</a></li>
+                    <li><a href="legal.html#terms-conditions" data-i18n="footer.termsConditions">Terms &amp;
+                            Conditions</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-contact">
+                <h2 data-i18n="footer.contactHeading">Contact</h2>
+                <address>
+                    <p>
+                        <a href="mailto:hello@codeacompany.com"><bdi dir="ltr">hello@codeacompany.com</bdi></a>
+                    </p>
+                    <p>
+                        <a href="tel:+15550102026"><bdi dir="ltr">+1 (555) 010-2026</bdi></a>
+                    </p>
+                </address>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <small>&copy; <bdi dir="ltr">2026</bdi> <span data-i18n="brand.name">Codea Company</span>. <span
+                    data-i18n="footer.rights">All rights reserved.</span></small>
+        </div>
+    </footer>
+</body>
+
+</html>
