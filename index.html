@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- Bilingual support: switch to lang="ar" dir="rtl" for Arabic (RTL) -->
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" data-theme="light">
 
 <head>
     <meta charset="UTF-8">
@@ -9,6 +9,11 @@
         content="Codea Company builds custom software, web, and mobile solutions and showcases flagship project products."
         data-i18n-content="landing.meta.description">
     <title data-i18n="landing.meta.title">Codea Company | Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
     <script src="js/landing.js" defer></script>
 </head>
@@ -28,15 +33,18 @@
                 data-i18n-aria-label="nav.ariaLabel">
                 <ul class="nav-list" id="primary-nav-list">
                     <li><a href="index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
-                    <li><a href="index.html#services" data-i18n="nav.services">Services</a></li>
-                    <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
                     <li><a href="store.html" data-i18n="nav.store">Store</a></li>
                     <li><a href="legal.html" data-i18n="nav.legal">Legal</a></li>
-                    <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
                 </ul>
             </nav>
 
             <div class="header-actions">
+                <!-- Theme toggle button placeholder (HTML structure only; logic added in JS phase) -->
+                <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme"
+                    aria-pressed="false" data-i18n-aria-label="theme.ariaLabel">
+                    <span class="theme-toggle-text" data-i18n="theme.dark">Dark</span>
+                </button>
+
                 <!-- Language switcher placeholder (HTML structure only; logic added in JS phase) -->
                 <div class="language-switcher" role="group" aria-label="Language selection"
                     data-i18n-aria-label="lang.ariaLabel">
@@ -204,49 +212,35 @@
                     </div>
                 </article>
 
-                <article class="project-card">
-                    <figure class="project-media">
-                        <img src="images/project-client-portal.png"
-                            alt="Preview of the enterprise client operations portal"
-                            data-i18n-alt="landing.projects.portal.imageAlt">
-                    </figure>
+                <article class="project-card project-card-coming-soon">
+                    <div class="project-media project-media-placeholder" aria-hidden="true">
+                        <span class="coming-soon-mark" data-i18n="landing.projects.comingSoon.badge">Coming Soon</span>
+                    </div>
                     <div class="project-body">
-                        <p class="project-category" data-i18n="landing.projects.portal.category">Web Platform</p>
-                        <h3 data-i18n="landing.projects.portal.title">Enterprise Operations Portal</h3>
-                        <p data-i18n="landing.projects.portal.description">
-                            A centralized dashboard enabling teams to manage service requests, track delivery
-                            milestones, and generate real-time operational reports.
+                        <p class="project-category project-category-soon"
+                            data-i18n="landing.projects.comingSoon.category">In Development</p>
+                        <h3 data-i18n="landing.projects.comingSoon.firstTitle">Upcoming Project</h3>
+                        <p data-i18n="landing.projects.comingSoon.firstDescription">
+                            A new software platform is currently in development. Stay tuned for launch updates and
+                            details.
                         </p>
-                        <ul class="project-tags">
-                            <li data-i18n="landing.projects.portal.tag1">Web App</li>
-                            <li data-i18n="landing.projects.portal.tag2">Analytics</li>
-                            <li data-i18n="landing.projects.portal.tag3">Cloud</li>
-                        </ul>
-                        <a class="project-link" href="#contact" data-i18n="landing.projects.portal.cta">Request Similar
-                            Solution</a>
+                        <p class="project-status" data-i18n="landing.projects.comingSoon.status">Coming Soon</p>
                     </div>
                 </article>
 
-                <article class="project-card">
-                    <figure class="project-media">
-                        <img src="images/project-mobile-booking.png"
-                            alt="Preview of the mobile service booking application"
-                            data-i18n-alt="landing.projects.mobile.imageAlt">
-                    </figure>
+                <article class="project-card project-card-coming-soon">
+                    <div class="project-media project-media-placeholder" aria-hidden="true">
+                        <span class="coming-soon-mark" data-i18n="landing.projects.comingSoon.badge">Coming Soon</span>
+                    </div>
                     <div class="project-body">
-                        <p class="project-category" data-i18n="landing.projects.mobile.category">Mobile Application</p>
-                        <h3 data-i18n="landing.projects.mobile.title">Service Booking Mobile App</h3>
-                        <p data-i18n="landing.projects.mobile.description">
-                            A bilingual customer booking application with scheduling, instant status notifications, and
-                            integrated customer support.
+                        <p class="project-category project-category-soon"
+                            data-i18n="landing.projects.comingSoon.category">In Development</p>
+                        <h3 data-i18n="landing.projects.comingSoon.secondTitle">Upcoming Project</h3>
+                        <p data-i18n="landing.projects.comingSoon.secondDescription">
+                            Another innovative Codea Company product is on the way. Check back soon for the full
+                            release.
                         </p>
-                        <ul class="project-tags">
-                            <li data-i18n="landing.projects.mobile.tag1">iOS &amp; Android</li>
-                            <li data-i18n="landing.projects.mobile.tag2">Scheduling</li>
-                            <li data-i18n="landing.projects.mobile.tag3">EN / AR</li>
-                        </ul>
-                        <a class="project-link" href="#contact" data-i18n="landing.projects.mobile.cta">Request Similar
-                            Solution</a>
+                        <p class="project-status" data-i18n="landing.projects.comingSoon.status">Coming Soon</p>
                     </div>
                 </article>
             </div>
