@@ -18,7 +18,7 @@
     <script src="js/landing.js" defer></script>
 </head>
 
-<body>
+<body class="landing-page">
     <!-- Accessibility skip link for keyboard users -->
     <a class="skip-link" href="#main-content" data-i18n="common.skipToContent">Skip to main content</a>
 
@@ -26,6 +26,7 @@
     <header class="site-header">
         <div class="header-inner">
             <a class="site-logo" href="index.html" aria-current="page" data-i18n-aria-label="brand.homeLink">
+                <img class="logo-mark" src="images/logo.svg" alt="" width="32" height="32">
                 <span class="logo-text" data-i18n="brand.name">Codea Company</span>
             </a>
 
@@ -33,7 +34,7 @@
                 data-i18n-aria-label="nav.ariaLabel">
                 <ul class="nav-list" id="primary-nav-list">
                     <li><a href="index.html" aria-current="page" data-i18n="nav.home">Home</a></li>
-                    <li><a href="store.html" data-i18n="nav.store">Store</a></li>
+                    <li><a href="store.html" data-i18n="nav.store">E-Store</a></li>
                     <li><a href="legal.html" data-i18n="nav.legal">Legal</a></li>
                 </ul>
             </nav>
@@ -84,8 +85,7 @@
             </div>
 
             <figure class="hero-media">
-                <!-- Placeholder image path inside existing images/ directory -->
-                <img src="images/hero-showcase.png" alt="Overview of Codea Company software dashboards and applications"
+                <img src="images/hero-showcase.svg" alt="Overview of Codea Company software dashboards and applications"
                     data-i18n-alt="landing.hero.imageAlt">
                 <figcaption data-i18n="landing.hero.imageCaption">Custom-built platforms crafted by Codea Company.
                 </figcaption>
@@ -130,6 +130,7 @@
 
             <div class="services-grid">
                 <article class="service-card">
+                    <img class="service-card-media" src="images/service-web.svg" alt="" loading="lazy">
                     <h3 data-i18n="landing.services.web.title">Web Application Development</h3>
                     <p data-i18n="landing.services.web.description">
                         Responsive, accessible, and scalable web platforms built with modern architectures for desktop
@@ -138,6 +139,7 @@
                 </article>
 
                 <article class="service-card">
+                    <img class="service-card-media" src="images/service-mobile.svg" alt="" loading="lazy">
                     <h3 data-i18n="landing.services.mobile.title">Mobile App Development</h3>
                     <p data-i18n="landing.services.mobile.description">
                         Native and cross-platform mobile applications designed for smooth performance and intuitive
@@ -146,6 +148,7 @@
                 </article>
 
                 <article class="service-card">
+                    <img class="service-card-media" src="images/service-web.svg" alt="" loading="lazy">
                     <h3 data-i18n="landing.services.custom.title">Custom Software Solutions</h3>
                     <p data-i18n="landing.services.custom.description">
                         Bespoke internal tools, automation pipelines, and system integrations that streamline your
@@ -154,6 +157,7 @@
                 </article>
 
                 <article class="service-card">
+                    <img class="service-card-media" src="images/service-cloud.svg" alt="" loading="lazy">
                     <h3 data-i18n="landing.services.cloud.title">Cloud &amp; DevOps</h3>
                     <p data-i18n="landing.services.cloud.description">
                         Secure cloud deployment, continuous integration, monitoring, and infrastructure optimization for
@@ -162,6 +166,7 @@
                 </article>
 
                 <article class="service-card">
+                    <img class="service-card-media" src="images/service-mobile.svg" alt="" loading="lazy">
                     <h3 data-i18n="landing.services.uiux.title">UI/UX Design</h3>
                     <p data-i18n="landing.services.uiux.description">
                         User-centered interfaces with multilingual and right-to-left readiness for regional and global
@@ -170,6 +175,7 @@
                 </article>
 
                 <article class="service-card">
+                    <img class="service-card-media" src="images/service-cloud.svg" alt="" loading="lazy">
                     <h3 data-i18n="landing.services.support.title">Maintenance &amp; Support</h3>
                     <p data-i18n="landing.services.support.description">
                         Ongoing updates, security patches, performance audits, and technical support after launch.
@@ -191,24 +197,21 @@
             <div class="projects-grid">
                 <article class="project-card project-card-featured">
                     <figure class="project-media">
-                        <img src="images/project-codea-suite.png" alt="Preview of the Codea Suite product platform"
-                            data-i18n-alt="landing.projects.suite.imageAlt">
+                        <img src="images/project-estore.svg" alt="E-Store portfolio project interface">
                     </figure>
                     <div class="project-body">
-                        <p class="project-category" data-i18n="landing.projects.suite.category">Flagship Product
-                            Ecosystem</p>
-                        <h3 data-i18n="landing.projects.suite.title">Codea Suite</h3>
-                        <p data-i18n="landing.projects.suite.description">
-                            A modular collection of developer kits, templates, and plugins built to accelerate modern
-                            software teams. Available directly through our online store.
+                        <p class="project-category">Portfolio Project</p>
+                        <h3>E-Store</h3>
+                        <p>
+                            A Codea Company portfolio case study for an e-commerce platform experience. This project is
+                            presented as work created for a client/portfolio, not as an online store operated by Codea.
                         </p>
                         <ul class="project-tags">
-                            <li data-i18n="landing.projects.suite.tag1">Templates</li>
-                            <li data-i18n="landing.projects.suite.tag2">Plugins</li>
-                            <li data-i18n="landing.projects.suite.tag3">Bilingual Ready</li>
+                            <li>E-Commerce</li>
+                            <li>Web Platform</li>
+                            <li>Case Study</li>
                         </ul>
-                        <a class="project-link" href="store.html" data-i18n="landing.projects.suite.cta">Browse Codea
-                            Suite Store</a>
+                        <a class="project-link" href="store.html">View E-Store Case Study</a>
                     </div>
                 </article>
 
@@ -218,11 +221,10 @@
                     </div>
                     <div class="project-body">
                         <p class="project-category project-category-soon"
-                            data-i18n="landing.projects.comingSoon.category">In Development</p>
+                            data-i18n="landing.projects.comingSoon.category">Upcoming Project</p>
                         <h3 data-i18n="landing.projects.comingSoon.firstTitle">Upcoming Project</h3>
                         <p data-i18n="landing.projects.comingSoon.firstDescription">
-                            A new software platform is currently in development. Stay tuned for launch updates and
-                            details.
+                            A new software platform is currently in development. Details will be added when available.
                         </p>
                         <p class="project-status" data-i18n="landing.projects.comingSoon.status">Coming Soon</p>
                     </div>
@@ -234,11 +236,10 @@
                     </div>
                     <div class="project-body">
                         <p class="project-category project-category-soon"
-                            data-i18n="landing.projects.comingSoon.category">In Development</p>
+                            data-i18n="landing.projects.comingSoon.category">Upcoming Project</p>
                         <h3 data-i18n="landing.projects.comingSoon.secondTitle">Upcoming Project</h3>
                         <p data-i18n="landing.projects.comingSoon.secondDescription">
-                            Another innovative Codea Company product is on the way. Check back soon for the full
-                            release.
+                            Another project is planned for future delivery. Details will be added when available.
                         </p>
                         <p class="project-status" data-i18n="landing.projects.comingSoon.status">Coming Soon</p>
                     </div>
@@ -356,6 +357,7 @@
         <div class="footer-grid">
             <div class="footer-brand">
                 <a class="site-logo" href="index.html">
+                    <img class="logo-mark" src="images/logo.svg" alt="" width="32" height="32">
                     <span class="logo-text" data-i18n="brand.name">Codea Company</span>
                 </a>
                 <p data-i18n="footer.summary">
@@ -364,37 +366,14 @@
             </div>
 
             <nav class="footer-nav" aria-label="Footer navigation" data-i18n-aria-label="footer.navAriaLabel">
-                <h2 data-i18n="footer.companyHeading">Company</h2>
+                <h2>Explore</h2>
                 <ul>
                     <li><a href="index.html" data-i18n="nav.home">Home</a></li>
-                    <li><a href="index.html#services" data-i18n="nav.services">Services</a></li>
-                    <li><a href="index.html#projects" data-i18n="nav.projects">Projects</a></li>
                     <li><a href="store.html" data-i18n="nav.store">Store</a></li>
-                    <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+                    <li><a href="legal.html#privacy-policy">Privacy Policy</a></li>
+                    <li><a href="legal.html#terms-conditions">Terms and Conditions</a></li>
                 </ul>
             </nav>
-
-            <nav class="footer-legal-nav" aria-label="Legal navigation" data-i18n-aria-label="footer.legalAriaLabel">
-                <h2 data-i18n="footer.legalHeading">Legal</h2>
-                <ul>
-                    <li><a href="legal.html" data-i18n="footer.legalOverview">Legal Overview</a></li>
-                    <li><a href="legal.html#privacy-policy" data-i18n="footer.privacyPolicy">Privacy Policy</a></li>
-                    <li><a href="legal.html#terms-conditions" data-i18n="footer.termsConditions">Terms &amp;
-                            Conditions</a></li>
-                </ul>
-            </nav>
-
-            <div class="footer-contact">
-                <h2 data-i18n="footer.contactHeading">Contact</h2>
-                <address>
-                    <p>
-                        <a href="mailto:hello@codeacompany.com"><bdi dir="ltr">hello@codeacompany.com</bdi></a>
-                    </p>
-                    <p>
-                        <a href="tel:+15550102026"><bdi dir="ltr">+1 (555) 010-2026</bdi></a>
-                    </p>
-                </address>
-            </div>
         </div>
 
         <div class="footer-bottom">

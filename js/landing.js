@@ -64,3 +64,31 @@
         }
     });
 })();
+
+/* Header: hide while scrolling down, show while scrolling up */
+(function initHeaderScrollBehavior() {
+    const header = document.querySelector('.site-header');
+    if (!header) return;
+
+    let lastY = window.scrollY;
+    let ticking = false;
+
+    function updateHeader() {
+        const currentY = window.scrollY;
+        const movement = currentY - lastY;
+        if (movement > 5 && currentY > header.offsetHeight) {
+            header.classList.add('header-hidden');
+        } else if (movement < -5 || currentY < 10) {
+            header.classList.remove('header-hidden');
+        }
+        lastY = currentY;
+        ticking = false;
+    }
+
+    window.addEventListener('scroll', function () {
+        if (!ticking) {
+            window.requestAnimationFrame(updateHeader);
+            ticking = true;
+        }
+    }, { passive: true });
+})();
